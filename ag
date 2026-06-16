@@ -1,0 +1,11 @@
+graph TD
+    A[Muestra: Cationes] --> B{¿Agregar HCl diluido?}
+    B -- Sí --> C[Precipitado: AgCl, PbCl2, Hg2Cl2]
+    B -- No --> D{¿Agregar Tioacetamida + HCl 0.3M?}
+    D -- Sí --> E[Precipitado: Grupo II - HgS, CuS, Bi2S3, etc.]
+    D -- No --> F{¿Agregar NH3/NH4+ (pH 9)?}
+    F -- Sí --> G[Precipitado: Grupo III - Fe, Al, Cr]
+    F -- No --> H[Resto de la muestra]
+    G --> I{¿Agregar NaOH Exceso?}
+    I -- Disuelve --> J[Presencia: Anfóteros Al, Zn, Cr]
+    I -- No Disuelve --> K[Presencia: Fe]
